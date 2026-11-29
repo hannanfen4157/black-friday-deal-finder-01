@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealScout — Real Black Friday &amp; Cyber Monday Deals 2026</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, each price checked on Nov 28, 2026 at the store named — with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">%</span>
+      <div>
+        <h1>DealScout</h1>
+        <p class="tagline">Black Friday &amp; Cyber Monday 2026 — deals we actually checked</p>
+      </div>
+    </div>
+    <div class="masthead-meta">
+      <span class="pill" id="checked-pill">Prices checked Nov 28, 2026</span>
+      <span class="pill pill-warm">Sale ends Cyber Monday, Nov 30</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" id="stats" aria-label="Sale summary">
+    <div class="stat"><span class="stat-num" id="stat-deals">–</span><span class="stat-label">deals checked</span></div>
+    <div class="stat"><span class="stat-num" id="stat-lows">–</span><span class="stat-label">new all-time lows</span></div>
+    <div class="stat"><span class="stat-num" id="stat-saving">–</span><span class="stat-label">total saving vs list</span></div>
+    <div class="stat"><span class="stat-num" id="stat-best">–</span><span class="stat-label">biggest discount</span></div>
+  </section>
+
+  <section class="controls" aria-label="Find a deal">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input type="search" id="search" placeholder="Search a product, brand or store…" autocomplete="off">
+    </label>
+    <div class="chips" id="cat-chips" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store">
+          <option value="all">All stores</option>
+          <option value="Amazon">Amazon</option>
+          <option value="Best Buy">Best Buy</option>
+        </select>
+      </label>
+      <label>Discount
+        <select id="minoff">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdict">
+          <option value="all">Any verdict</option>
+          <option value="new-low">New all-time low</option>
+          <option value="strong">Strong deal</option>
+          <option value="routine">Routine sale</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount %</option>
+          <option value="saving">Biggest saving $</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+      <button type="button" id="reset" class="reset-btn">Reset filters</button>
+    </div>
+  </section>
+
+  <p class="results-line" id="results-line" role="status"></p>
+
+  <section class="grid" id="grid" aria-live="polite"></section>
+
+  <p class="empty" id="empty" hidden>No deals match those filters. Try clearing the search or lowering the discount.</p>
+
+  <section class="method">
+    <h2>How we checked every price</h2>
+    <p>Each deal on this page was checked on <strong>Nov 28, 2026</strong> — Black Friday weekend — against the store named on the card, or against a deals roundup that names that store. The “usual” price is the store’s list price or comparable value at the time of the check, and the discount is worked out from those two numbers, so it always adds up. Nothing here is a guess: if a price could not be verified, the deal is not listed.</p>
+    <p>Our verdicts are honest on purpose. <strong class="v-new-low">New low</strong> means the lowest price the source has tracked. <strong class="v-strong">Strong deal</strong> means a genuine cut worth acting on. <strong class="v-routine">Routine sale</strong> means the saving is small, bundled, or a price that comes around often — buy it if you need it, not because the clock is ticking.</p>
+    <p>Sources for this round: 9to5Mac (Apple deals, Nov 26–27), MacRumors (TVs, audio &amp; accessories, Nov 27), CNN Underscored (TV deals, Nov 27), PopSci (Amazon home &amp; kitchen, Nov 24), and Best Buy’s own product pages (Nov 28). Prices move during Black Friday — the store page is the final word.</p>
+    <p class="method-note">DealScout is an independent roundup. Store links go to the product at that store; we earn nothing from them. Prices in US dollars.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>DealScout · Black Friday &amp; Cyber Monday 2026 · All prices checked Nov 28, 2026 · Sale ends Nov 30, 2026</p>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
